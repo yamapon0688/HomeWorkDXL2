@@ -19,9 +19,9 @@ public:
 	void Move(Vector2 input);
 	void refuel();
 
-	// ï`âÊ(âº)
+	// ï`âÊ
 	void Draw();
-	// îRóøè¡îÔ(âº)
+	// îRóøè¡îÔ
 	void consumeFuel();
 };
 
@@ -31,12 +31,12 @@ Car::Car(const char* name, int number, int width, int length, int height, Vector
 {
 }
 
-void Car::FindPosition()
+void Car::FindPosition() // ç¿ïWï\é¶
 {
 	DrawFormatString(0, 40, 0xffffff, "Car Position: (%d, %d)", pos.x, pos.y);
 }
 
-void Car::Move(Vector2 input)
+void Car::Move(Vector2 input) // à⁄ìÆ
 {
 	if (fuelLevel > 0)
 	{
@@ -46,7 +46,7 @@ void Car::Move(Vector2 input)
 	
 }
 
-void Car::refuel()
+void Car::refuel() // ããñ˚
 {
 	DrawFormatString(0, 20, 0xffffff, "Refueling...");
 	if (fuelLevel < fuelTankCapacity)
@@ -59,7 +59,7 @@ void Car::refuel()
 	}
 }
 
-void Car::consumeFuel()
+void Car::consumeFuel() // îRóøè¡îÔ
 {
 	if (fuelLevel > 0)
 	{
@@ -67,7 +67,7 @@ void Car::consumeFuel()
 	}
 }
 
-void Car::Draw()
+void Car::Draw() // é‘ÅAîRóøÇÃï\é¶
 {
 	DrawBox(pos.x, pos.y, pos.x + width, pos.y + length, 0xffffff, true);
 	DrawFormatString(0, 0, 0xffffff, "Fuel Level: %.1f", fuelLevel);
