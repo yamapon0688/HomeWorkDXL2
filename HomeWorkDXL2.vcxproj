@@ -135,12 +135,14 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="5.12\Main.cpp" />
+    <ClCompile Include="5.12_5.26\Car.cpp" />
+    <ClCompile Include="5.12_5.26\Main.cpp" />
+    <ClCompile Include="5.12_5.26\Vector.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="5.12\Car.h" />
-    <ClInclude Include="5.12\System.h" />
-    <ClInclude Include="5.12\Vector.h" />
+    <ClInclude Include="5.12_5.26\Car.h" />
+    <ClInclude Include="5.12_5.26\System.h" />
+    <ClInclude Include="5.12_5.26\Vector.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
